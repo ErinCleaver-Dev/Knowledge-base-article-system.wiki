@@ -1,6 +1,5 @@
-<link rel="stylesheet" type="text/css" media="all" href="URL" />
 
-(setq markdown-css-paths '("/path/to/style.css"))
+<link rel="stylesheet" type="text/css" href="style.css">
 
 
 <h1 align="center" border-bottom="none">Knowledge base article system:</h1>
