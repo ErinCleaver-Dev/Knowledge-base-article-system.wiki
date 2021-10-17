@@ -99,6 +99,7 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * Key terms - array of strings 
 * video - array of string
 * post - array of strings(should it be a chunck of long string)?
+* likes - number
 
 **FeedBack model:**
 * Mongoose id
