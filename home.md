@@ -128,16 +128,13 @@ user_history model:
 * searchPost - get
 * article-history api
 
-**Comments api:**
-* createComment - Post
-* editComment -Post
-* displayComments - Post
+
 * getComments - Get
 
 **feedBack api:**
 * createfeedBack - Post
-**report api:**
-* createReport - post
+* editComment -Post
+* displayComment - Post
 
 <h2 align="center">Features:</h2>
 **Knowledge Database:**
