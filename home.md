@@ -3,7 +3,7 @@
 
 
 <h1 align="center" border-bottom="none">Knowledge base article system:</h1>
-<h2 align="center">version 0.0.02</h2>
+<h2 align="center">version 0.0.03</h2>
 <h2 align="center">last updated 10-16-21</h2>
 <h2 align="center">_Goal and Vision_</h2>
 <p align="center">We would like to build a Knowledge Base Article Database System (KBA) for users or visitors to create knowledge articles for sharing and helping people who look for information.
@@ -99,7 +99,6 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * Key terms - array of strings 
 * video - array of string
 * post - array of strings(should it be a chunck of long string)?
-* likes - number 
 
 **FeedBack model:**
 * Mongoose id
