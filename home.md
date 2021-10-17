@@ -106,7 +106,8 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * feeback_type: [‘bug’, ‘userFeedback’, ‘custom request’’]
 * Title_Reason - String
 * post - String
-* the use_idr: one to one
+* Article_id: Object_ID
+* use_id: Object_ID
 
 user_history model:
 * Mongoose id
