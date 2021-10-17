@@ -110,13 +110,6 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * post - String
 * the use_idr: one to one
 
-**report model:**
-* Mongoose id
-* report category - string
-* post - String
-* the user - one to one
-* corresponding article - one to one
-
 user_history model:
 * Mongoose id
 * history_type : [‘view article’, ‘save article’, ‘login_tries’];
