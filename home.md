@@ -89,8 +89,6 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * First name: string
 * Last name: string
 * Token: string
-* Array of created articles - many to One relationship (one to many ? because one person with lot articles)
-* Array of comments - many to one relationship
 
 **Article model:** 
 * Mongoose id
