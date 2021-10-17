@@ -101,17 +101,7 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * Key terms - array of strings 
 * video - array of string
 * post - array of strings(should it be a chunck of long string)?
-* Comments - array -  one article can have many comments 
 * likes - number 
-* Array of users who saved it - many to one
-* Array of users who report it 
-
-**Comment model:**
-* Mongoose id
-* Comment - string
-* article - one to one
-* user - one to one 
-* shows users name or short name.
 
 **FeedBack model:**
 * Mongoose id
