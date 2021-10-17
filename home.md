@@ -117,9 +117,8 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 
 user_history model:
 * Mongoose id
-* history_type : [‘view article’, ‘save article’, ‘login_tries’];
+* history_type : [‘view article’, ‘save article’, 'feedback',‘login_tries’];
 * Object_ID: {type: Schema.Types.ObjectId}
-* Object_type:[‘article’, ‘posts’, ‘user’]
 
 Likes model:
 * user id: {
