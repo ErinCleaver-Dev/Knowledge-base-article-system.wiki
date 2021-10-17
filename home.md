@@ -3,7 +3,7 @@
 
 
 <h1 align="center" border-bottom="none">Knowledge base article system:</h1>
-<h2 align="center">version 0.0.0.1</h2>
+<h2 align="center">version 0.0.02</h2>
 <h2 align="center">last updated 10-16-21</h2>
 <h2 align="center">_Goal and Vision_</h2>
 <p align="center">We would like to build a Knowledge Base Article Database System (KBA) for users or visitors to create knowledge articles for sharing and helping people who look for information.
@@ -114,6 +114,11 @@ user_history model:
 * history_type : [‘view article’, ‘save article’, ‘login_tries’];
 * Object_ID: {object_id}
 * Object_type:[‘article’, ‘posts’, ‘user’]
+
+Likes model:
+* user id: Object
+* Objectid: Object
+* liked: Boolean
 
 <h3>_API_</h3>
 **User api:**
