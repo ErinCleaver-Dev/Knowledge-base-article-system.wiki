@@ -121,6 +121,7 @@ user_history model:
 * Object_ID: {type: Schema.Types.ObjectId}
 
 Likes model:
+* mongoose id
 * user id: {
         type: Schema.Types.ObjectId,
         ref: 'user'
