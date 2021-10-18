@@ -3,7 +3,7 @@
 
 
 <h1 align="center" border-bottom="none">Knowledge base article system:</h1>
-<h2 align="center">version 0.0.0.1</h2>
+<h2 align="center">version 0.0.03.1</h2>
 <h2 align="center">last updated 10-16-21</h2>
 <h2 align="center">_Goal and Vision_</h2>
 <p align="center">We would like to build a Knowledge Base Article Database System (KBA) for users or visitors to create knowledge articles for sharing and helping people who look for information.
@@ -89,8 +89,6 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * First name: string
 * Last name: string
 * Token: string
-* Array of created articles - many to One relationship (one to many ? because one person with lot articles)
-* Array of comments - many to one relationship
 
 **Article model:** 
 * Mongoose id
@@ -101,37 +99,37 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 * Key terms - array of strings 
 * video - array of string
 * post - array of strings(should it be a chunck of long string)?
-* Comments - array -  one article can have many comments 
-* likes - number 
-* Array of users who saved it - many to one
-* Array of users who report it 
-
-**Comment model:**
-* Mongoose id
-* Comment - string
-* article - one to one
-* user - one to one 
-* shows users name or short name.
+* likes - number
 
 **FeedBack model:**
 * Mongoose id
 * feeback_type: [‘bug’, ‘userFeedback’, ‘custom request’’]
 * Title_Reason - String
 * post - String
-* the use_idr: one to one
-
-**report model:**
-* Mongoose id
-* report category - string
-* post - String
-* the user - one to one
-* corresponding article - one to one
+* Article_id:{
+        type: Schema.Types.ObjectId,
+        ref: 'Article'
+    }
+* use_id: {
+        type: Schema.Types.ObjectId,
+        ref: 'User'
+    }
 
 user_history model:
 * Mongoose id
-* history_type : [‘view article’, ‘save article’, ‘login_tries’];
-* Object_ID: {object_id}
-* Object_type:[‘article’, ‘posts’, ‘user’]
+* history_type : [‘view article’, ‘save article’, 'feedback',‘login_tries’];
+* Object_ID: {type: Schema.Types.ObjectId}
+
+Likes model:
+* mongoose id
+* user id: {
+        type: Schema.Types.ObjectId,
+        ref: 'user'
+    }
+* Objectid: {
+        type: Schema.Types.ObjectId
+    }
+* liked: Boolean
 
 <h3>_API_</h3>
 **User api:**
@@ -147,16 +145,13 @@ user_history model:
 * searchPost - get
 * article-history api
 
-**Comments api:**
-* createComment - Post
-* editComment -Post
-* displayComments - Post
+
 * getComments - Get
 
 **feedBack api:**
 * createfeedBack - Post
-**report api:**
-* createReport - post
+* editComment -Post
+* displayComment - Post
 
 <h2 align="center">Features:</h2>
 **Knowledge Database:**
