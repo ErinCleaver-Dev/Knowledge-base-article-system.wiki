@@ -92,7 +92,7 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 
 **Article model:** 
 * Mongoose id
-* Date
+* Date: DateTime
 * Linked to User - one to one
 * Title - string
 * Category - string
@@ -119,6 +119,7 @@ user_history model:
 * Mongoose id
 * history_type : [‘view article’, ‘save article’, 'feedback',‘login_tries’];
 * Object_ID: {type: Schema.Types.ObjectId}
+* Date: DateTime 
 
 Likes model:
 * mongoose id
