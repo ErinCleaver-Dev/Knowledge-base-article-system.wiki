@@ -93,6 +93,7 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 **Article model:** 
 * Mongoose id
 * Date: DateTime
+* Last_Revised Date: DateTime
 * Linked to User - one to one
 * Title - string
 * Category - string
