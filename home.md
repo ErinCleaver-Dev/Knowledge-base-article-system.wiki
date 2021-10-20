@@ -104,18 +104,17 @@ Profile, Create Articles, Article collections, Comments collections, Articles Hi
 
 **User_response model:**
 * Mongoose id
-* feeback_type: [‘bug’, ‘userFeedback’, ‘custom request’’]
-* Title_Reason - String
-* post - String
+* userResponse_type: [‘Issue’, ‘Comments’]
+* post_content - String
 * comment_id: {
         type: schema.Types.ObjectId,
-        ref: 'comment'
+        ref: 'User_response'
 }
 * Article_id:{
         type: Schema.Types.ObjectId,
         ref: 'Article'
     }
-* use_id: {
+* user_id: {
         type: Schema.Types.ObjectId,
         ref: 'User'
     }
