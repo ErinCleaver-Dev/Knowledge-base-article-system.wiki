@@ -20,50 +20,66 @@ Deployment tool: Vercel
 <h3 align="center">_Pages_</h3>
 
 **Nav-bar:** {
-Before login: SignUp, SignIn, Home
-After login: Home, dashboard, logout
+Before login: SignUp, Login, Home
+After login: Home, logout
 }
 
-**Dashboard side-bar:** {
-Profile, Create Articles, Article collections, Comments collections, Articles History, FeedBack/ Support
+**Home side-bar:** {
+Profile, Users Articles, Create Article, Saved Articles, Comment History, View History, feedBack/Supp
 }
 
 **Home page:**
 * List categories for the user to select. (Searching box, category, popular articles)
 * Will list the top 10 knowledge articles.  
 
-**Sign Up Page:** (my concern, if we would like to add google, i think for this part, we would use the firebase for register and sigIn)
+**Sign Up Page:** (firebase)
 * Register local profile 
 * Register google profile.  
 
-**Login Page:**
+**Login Page:** (firebase)
 * Google login
 * Login with username and password
 * Forgot password link - Self-service portal - password changes -Yes
 
-**Dashboard - Profile page:** (should we show photo? it would cause  a lot of memory right)
+**Home - Profile page:** 
 * Update password.
-* Update contact information
+* Update profile information.
 * shows profile information.
+* Link with Google
 
-**Dashboard - Article collections:**
+**Home - Users' Articles page:**
 * shows saved articles.
 
-**Dashboard - Create Article page:** (would it allow to upload pics?)
+**Home - Create Article page:** (would it allow to upload pics?)
 * Lets a logged in user create a new article and submit it.
 
-**Dashboard - Comments page:**
-* Show the articles collections that user left comments on.
+**Home - SavedArticles page:**
+* Show user's saved articles.
 
-**Dashboard - Articles view History:**
+**Home - Comment History page: **
+* show any activity from user's comments.
+
+**Home - View History page:**
 * show the user article views history.
 
-**Dashboard- FeedBack/Support Contact**
+**Home- FeedBack/Supp**
 * show FebBack form and Support Contact ways.
 * create gmail account for kba
 * turn off 2fa
 * turn on less secure app
 * use nodemailer
+
+** Edit Article page **
+* Owner of the article can edit on it.
+
+** View Article page **
+* What would user see when they view articles.
+
+** Search - Page **
+** Category - Page **
+
+
+
 * (backend)
 
 **View Article page:**
