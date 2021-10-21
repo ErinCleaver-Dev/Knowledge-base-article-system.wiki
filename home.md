@@ -11,7 +11,7 @@
 <h2 align="center">_Team Member_</h2>
 <p align="center">Erin, Jimmy</p>
 <h2 align="center">_Tools_</h2>
-<p>Technologies: React, firebase, mongoDB altas, reduct, GitHub, Balsamiq(or other), Express(node)
+<p>Technologies: React, firebase, mongoDB altas, reduct, GitHub, Balsamiq(or other), Express(node), figma
 </p>
 <p>
 Deployment tool: Vercel
