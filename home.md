@@ -147,8 +147,9 @@ Likes model:
         type: Schema.Types.ObjectId,
         ref: 'user'
     }
-* Objectid: {
-        type: Schema.Types.ObjectId
+* Article id: {
+        type: Schema.Types.ObjectId,
+        ref: 'user'
     }
 * liked: Boolean
 
