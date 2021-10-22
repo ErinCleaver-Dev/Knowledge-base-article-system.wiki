@@ -114,7 +114,7 @@ Profile, Users Articles, Create Article, Saved Articles, Comment History, View H
 * Category - string
 * Key terms - array of strings 
 * video - array of string
-* post_content - array of strings(should it be a chunck of long string)?
+* post_content - string
 * likes - number
 
 **User_response model:**
