@@ -153,7 +153,7 @@ Likes model:
 * liked: Boolean
 
 <h3>_Services_</h3>
-**Article Services**
+**Article Services:**
 * getAll
 * create
 * getOneById
