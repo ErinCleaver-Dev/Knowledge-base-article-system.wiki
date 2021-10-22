@@ -100,7 +100,7 @@ Profile, Users Articles, Create Article, Saved Articles, Comment History, View H
 
 **User Model:**  (This is my Idea: because we would use Google login, so we can use Firebase for email, and google login in the frontend for authentication. After authentication succeeds, we would using firebase UserID or other information to store them inside MongoDB. (Firebase for frontend authentication, and MongoDB for backend verification, creation and accessing MongoDB database)
 * Mongoose id
-* username: email address
+* email: email address
 * shortname: string
 * First name: string
 * Last name: string
@@ -108,7 +108,7 @@ Profile, Users Articles, Create Article, Saved Articles, Comment History, View H
 
 **Article model:** 
 * Mongoose id
-* Date: DateTime
+* Published Date: DateTime
 * Last_Revised Date: DateTime
 * Linked to User - one to one
 * Title - string
