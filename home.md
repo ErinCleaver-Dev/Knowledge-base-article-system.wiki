@@ -3,7 +3,7 @@
 
 
 <h1 align="center" border-bottom="none">Knowledge base article system:</h1>
-<h2 align="center">version 0.0.03.5</h2>
+<h2 align="center">version 0.0.03.6</h2>
 <h2 align="center">last updated 10-16-21</h2>
 <h2 align="center">_Goal and Vision_</h2>
 <p align="center">We would like to build a Knowledge Base Article Database System (KBA) for users or visitors to create knowledge articles for sharing and helping people who look for information.
@@ -110,7 +110,7 @@ Profile, Users Articles, Create Article, Saved Articles, Comment History, View H
 * Mongoose id
 * Published Date: DateTime
 * Last_Revised Date: DateTime
-* Linked to User - one to one
+* User_id :{types, ref}
 * Title - string
 * Category - string
 * Key terms - array of strings 
