@@ -152,6 +152,14 @@ Likes model:
     }
 * liked: Boolean
 
+<h3>_Services_</h3>
+**Article Services**
+* getAll
+* create
+* getOneById
+* getPosts 
+
+
 <h3>_API_</h3>
 **User api:**
 * registerUser - post 
