@@ -104,7 +104,7 @@ Profile, Users Articles, Create Article, Saved Articles, Comment History, View H
 * shortname: string
 * First name: string
 * Last name: string
-* UDI: UDI
+* UDI: string
 
 **Article model:** 
 * Mongoose id
